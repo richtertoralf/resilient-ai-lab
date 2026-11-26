@@ -4,6 +4,10 @@
 
 Dieses Verzeichnis ist die offene Werkstatt hinter dem [Manifest](../README.md). Hier sollen Gedanken, technische Untersuchungen, praktische Versuche und ihre Ergebnisse zusammenfinden. Die folgende Gliederung ist ein erster Entwurf, keine verbindliche Reihenfolge und kein Implementierungsauftrag.
 
+## Starting point — The Lab Today
+
+[Eine Momentaufnahme der vorhandenen Infrastruktur, Agenten und Abhängigkeiten](the-lab-today/README.md).
+
 ## 01 — Beyond the Hype
 
 - Was verstehen wir unter digitaler Souveränität, und wann wird sie zum Selbstzweck?
