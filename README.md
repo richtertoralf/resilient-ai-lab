@@ -1,5 +1,7 @@
 Resilient AI Lab
 
+![Resilient AI Lab – surrealistische digitale Landschaft](assets/resilient-ai-lab-cover.jpg)
+
 Stay curious. Stay independent. Keep experimenting.
 
 Cloud when useful. Local when necessary.
