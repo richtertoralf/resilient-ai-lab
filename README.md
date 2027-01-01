@@ -234,7 +234,7 @@ Ich komme ursprünglich aus dem kaufmännischen Bereich und beschäftige mich se
 
 Mich interessieren nicht nur Technologien, sondern auch ihre wirtschaftlichen Zusammenhänge, ihre Geschichte und die Denkweisen, aus denen sie entstehen.
 
-Ich entwickle unter anderem Systeme für Sport-Liveproduktionen, automatisierte Bildregie, Broadcast-Grafiken und die Verarbeitung von Wettkampfdaten.
+Ich entwickle unter anderem eigene Software und technische Systeme.
 
 Dabei bewege ich mich regelmäßig zwischen sehr unterschiedlichen Welten: Softwareentwicklung, Netzwerktechnik, Gestaltung, Medienproduktion und Wirtschaftlichkeit.
 

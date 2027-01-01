@@ -54,15 +54,7 @@ Schematische Darstellung der Rollen und Zusammenarbeit, keine feste Zuordnung zu
 
 ## Real projects, real problems
 
-| Projekt | Schwerpunkt |
-|---|---|
-| Live Production Engine | Automatisierte Live-Regie |
-| GFX-Engine | Broadcast-Grafiken |
-| Contest-Simulator | Wettkampfsimulation |
-| RaceVision | Bildanalyse |
-| Brand Design | Gestaltung |
-| Production Architecture | Architektur |
-| PTZ Outdoor Housing | Hardwareentwicklung |
+Das Lab arbeitet an echten Projekten: Softwareentwicklung, Gestaltung und Hardware.
 
 ## Local vs. Cloud
 
